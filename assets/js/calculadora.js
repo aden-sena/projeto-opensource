@@ -1,0 +1,22 @@
+function calc(uladora){
+    switch(op){
+        case '+':
+            prompt(`${n[0]} + ${n[1]} = ${n + n1}`);
+            break;
+        case '-':
+            prompt(`${n[0]} - ${n[1]} = ${n - n1}`);
+            break;
+        case '*':
+            prompt(`${n[0]} x ${n[1]} = ${n * n1}`);
+            break;
+        case '/':
+            prompt(`${n[0]} / ${n[1]} = ${n / n1}`);
+            break;
+    }
+}
+let n = []
+for(let i = 0; i > 2; i++){
+let a = Number.parseInt(prompt("Digite um número:"));
+n.push(a);
+}
+calc();
