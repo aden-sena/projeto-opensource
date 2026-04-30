@@ -12,6 +12,9 @@ function calc(uladora){
         case '/':
             alert(`${n[0]} / ${n[1]} = ${n[0] / n[1]}`);
             break;
+        default:
+            alert("INVÁLIDO!");
+            break;
     }
 }
 let n = []
