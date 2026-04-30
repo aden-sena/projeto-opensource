@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora JS</title>
+    <style>
+        .calculadora { border: 2px solid #333; padding: 10px; display: inline-block; border-radius: 5px; }
+        #visor { width: 160px; height: 30px; text-align: right; margin-bottom: 10px; }
+        button { width: 40px; height: 40px; margin: 2px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    
+    <div class="calculadora">
+        <input type="text" id="visor" disabled> <br>
+        
+        <button onclick="limpar()">C</button>
+        <button onclick="adicionar('/')">/</button>
+        <button onclick="adicionar('*')">*</button>
+        <button onclick="adicionar('-')">-</button> <br>
+        
+        <button onclick="adicionar('7')">7</button>
+        <button onclick="adicionar('8')">8</button>
+        <button onclick="adicionar('9')">9</button>
+        <button onclick="adicionar('+')">+</button> <br>
+        
+        <button onclick="adicionar('4')">4</button>
+        <button onclick="adicionar('5')">5</button>
+        <button onclick="adicionar('6')">6</button>
+        <button onclick="calcular()">=</button> <br>
+        
+        <button onclick="adicionar('1')">1</button>
+        <button onclick="adicionar('2')">2</button>
+        <button onclick="adicionar('3')">3</button>
+        <button onclick="adicionar('0')">0</button>
+    </div>
+
+    <script src="assets/js/calculadora.js"></script>
+"></script>
+</body>
+</html>
