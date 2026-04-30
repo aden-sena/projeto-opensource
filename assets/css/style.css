@@ -1,0 +1,74 @@
+body{
+    margin: 0;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif}
+.cabecalho{
+    background-color: aqua;
+    padding: 15px 0;
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+}
+.navegacao{
+    width: 100%;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+}
+.navegacao ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+.navegacao li{
+    padding: 8px 0;
+}
+.navegacao a{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    font-size: 1.1rem;
+    transition: 0.25s;
+}
+.navegacao a:hover{
+    color: rgba(0, 68, 92, 0.493);
+}
+.logo{
+    padding-left: 1.5rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+.cards{
+    padding-top: 20px;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    gap: 30px;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    background-color: beige;
+    align-items: center;
+    border-radius: 20px;
+}
+.card-content{
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    padding: 5px 5px;
+}
+
+.card-content{
+    padding-bottom: 5px;
+}
+.card img{
+    padding-top: 5px;
+    max-width: 250px;
+   
+}
+.card-content button{
+    background-color: rgb(0, 158, 121);
+    color: aliceblue;
+    
+}   
