@@ -48,7 +48,7 @@ body{
     display: flex;
     flex-direction: column;
     align-content: center;
-    background-color: beige;
+    background-color: rgb(255, 223, 223);
     align-items: center;
     border-radius: 20px;
 }
